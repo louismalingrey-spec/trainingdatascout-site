@@ -1,16 +1,17 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Training Data Scout</title>
-<meta name="description" content="Independent recruiters. We work mainly with AI labs' data providers, sourcing experts and companies with valuable data to help train frontier AI models.">
+<script>document.documentElement.className += " js";</script>
+<title>Training Data Scout: what your company archive is worth to AI companies</title>
+<meta name="description" content="AI-data programmes license company work archives to train models. Training Data Scout tells you if yours fits and introduces you. Non-exclusive licence, not a sale. The data stays yours.">
 <meta name="theme-color" content="#e7e8e6">
 <link rel="canonical" href="https://trainingdatascout.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Training Data Scout">
-<meta property="og:description" content="Independent recruiters. We work mainly with AI labs' data providers, sourcing experts and companies with valuable data to help train frontier AI models.">
+<meta property="og:description" content="Find out what your company's work archive is worth to AI companies. A non-exclusive licence, not a sale. The data stays yours.">
 <meta property="og:url" content="https://trainingdatascout.com/">
 <meta property="og:image" content="https://trainingdatascout.com/assets/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,11 +20,23 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#contact">Skip to contact</a>
+<a class="skip" href="#main">Skip to content</a>
 
 <div class="frame">
   <header class="bar">
-    <h1 class="wordmark" translate="no">Training Data Scout<span class="block" aria-hidden="true"></span></h1>
+    <a class="wordmark" href="index.html" translate="no">Training Data Scout<span class="block" aria-hidden="true"></span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="bars" aria-hidden="true"></span><span class="label">Menu</span></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#data">Your archive</a></li>
+        <li><a href="#process">How it works</a></li>
+        <li><a href="#anonymisation">Anonymisation</a></li>
+        <li><a href="#value">Value</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a class="nav-mail" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
   <figure class="photo">
@@ -32,37 +45,327 @@
     <canvas id="dither" aria-hidden="true"></canvas>
   </figure>
 
-  <main>
-    <section class="statement">
-      <p>We're independent recruiters.<br>We work mainly with AI labs' data providers, sourcing experts and companies with valuable data to help train frontier AI models.</p>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">What your company's archive is worth to AI companies.</h1>
+      <p class="lede">AI-data programmes license work archives to train their models. We tell you if yours fits, and introduce you if you want.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:contact@trainingdatascout.com?subject=Our%20archive">Email us</a>
+        <p class="note">No data needed for a first conversation.</p>
+      </div>
     </section>
 
-    <section class="cards" aria-label="What we look for">
-      <article class="card">
-        <canvas class="picto" data-picto="company" aria-hidden="true"></canvas>
-        <h2>Company data</h2>
-        <p>We're looking for companies, live or dead, whose work archives could help train better models.</p>
-      </article>
-      <article class="card">
-        <canvas class="picto" data-picto="expert" aria-hidden="true"></canvas>
-        <h2>Experts in their field</h2>
-        <p>We're looking for people with deep, hands-on knowledge of their profession.</p>
-      </article>
+    <!-- 01 Your archive: what is it? -->
+    <section class="sec" id="data" aria-labelledby="data-title">
+      <div class="sec-head">
+        <span class="num">01 / Your archive</span>
+        <h2 id="data-title">What AI companies want from it</h2>
+      </div>
+      <div class="split">
+        <figure class="diag">
+          <div class="diag-box"><canvas data-diagram="archive" width="96" height="52" role="img" aria-label="Animation: archive boxes on shelves and a server rack crumble into grain and re-form."></canvas></div>
+          <figcaption>Years of drawings, reports, code and decisions, kept on shelves and servers.</figcaption>
+        </figure>
+        <div class="split-body">
+          <p class="quote">Models have read the public web. What they lack is how work gets done: the drafts, revisions, tests and tickets.</p>
+          <div class="blk">
+            <table class="tbl">
+              <caption>Typical archives</caption>
+              <tbody>
+                <tr><th scope="row">Engineering</th><td>CAD drawings with revisions, test reports</td></tr>
+                <tr><th scope="row">Construction</th><td>Project drawings, RFIs, site diaries</td></tr>
+                <tr><th scope="row">Software</th><td>Repositories with history, tickets, code reviews</td></tr>
+                <tr><th scope="row">Law, accounting</th><td>Templates, clause libraries, audit files</td></tr>
+                <tr><th scope="row">Design, media</th><td>Layered source files, briefs, raw footage</td></tr>
+                <tr><th scope="row">Consulting</th><td>Reports and models, with their drafts</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <dl class="kv blk">
+            <div><dt>What counts</dt><dd>Many files, several years, with their versions.</dd></div>
+            <div><dt>Company status</dt><dd>Trading, winding down or closed, if someone holds the rights.</dd></div>
+          </dl>
+        </div>
+      </div>
     </section>
 
-    <section id="contact" class="contact">
-      <a class="mail" href="mailto:contact@trainingdatascout.com">
-        <span class="mail-lead">Reach out</span>
-        <span class="mail-addr">contact@trainingdatascout.com</span>
-      </a>
+    <!-- 02 How it works: what does the company do? -->
+    <section class="sec" id="process" aria-labelledby="process-title">
+      <div class="sec-head">
+        <span class="num">02 / How it works</span>
+        <h2 id="process-title">Five steps. Data moves only at step 4.</h2>
+      </div>
+      <div class="split">
+        <figure class="diag">
+          <div class="diag-box"><canvas data-diagram="pipeline" width="96" height="38" role="img" aria-label="Animation: a packet of data leaves the archive, passes the scope you chose, and waits at a padlock on the company boundary. Once the contract is signed the padlock opens and the packet goes on to the anonymised copy and to model training."></canvas></div>
+          <figcaption>Nothing leaves the company before the contract is signed.</figcaption>
+        </figure>
+        <div class="split-body">
+          <ol class="steps">
+            <li><span class="n">1</span><div><b>First conversation</b><span>By email. A description is enough.</span></div><em class="tag">No data</em></li>
+            <li><span class="n">2</span><div><b>You choose the scope</b><span>Years, systems, exclusions.</span></div><em class="tag">No data</em></li>
+            <li><span class="n">3</span><div><b>Introduction, under NDA</b><span>To a programme looking for your kind of archive.</span></div><em class="tag">No data</em></li>
+            <li><span class="n">4</span><div><b>Licence signed</b><span>An anonymised copy is prepared. You approve a sample.</span></div><em class="tag ink">Data moves</em></li>
+            <li><span class="n">5</span><div><b>Delivery and payment</b><span>The buyer pays you, as set in the licence.</span></div><em class="tag">As agreed</em></li>
+          </ol>
+          <div class="duo">
+            <div>
+              <h3>You</h3>
+              <ul class="sq">
+                <li>Describe what the company kept</li>
+                <li>Choose scope and exclusions</li>
+                <li>Approve a sample</li>
+                <li>Sign, or walk away</li>
+              </ul>
+            </div>
+            <div>
+              <h3>We</h3>
+              <ul class="sq">
+                <li>Say what programmes are asking for</li>
+                <li>Help size volumes and years</li>
+                <li>Make the introduction</li>
+                <li>Stay on hand until you sign or stop</li>
+              </ul>
+            </div>
+          </div>
+          <dl class="kv blk">
+            <div><dt>Time</dt><dd>Usually weeks, not days.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Anonymisation: is it safe? -->
+    <section class="sec" id="anonymisation" aria-labelledby="anon-title">
+      <div class="sec-head">
+        <span class="num">03 / Anonymisation</span>
+        <h2 id="anon-title">Names go. The work stays.</h2>
+      </div>
+      <div class="split">
+        <figure class="diag">
+          <div class="diag-box"><canvas data-diagram="anon" width="96" height="60" role="img" aria-label="Animation: on a project document, the company logo, the names and the signature dissolve into grain and re-form as neutral labels such as Company 01, Person 07 and Client 03. The technical drawing stays as it is."></canvas></div>
+          <figcaption>Names, logos and signatures become neutral labels. The drawing and the text stay.</figcaption>
+        </figure>
+        <div class="split-body">
+          <p class="notice">Done by the AI-data programme, under the licence contract. Not by us.</p>
+          <div class="ba blk" aria-label="Illustration with made-up data">
+            <p class="ba-label">Illustration, made-up data</p>
+            <p><span class="side">Before</span><span>Sarah Collins, Harlow Fabrications: “Fenwick Rail rejected batch 14 again.”</span></p>
+            <p><span class="side ink">After</span><span><mark>Person 07</mark>, <mark>Company 01</mark>: “<mark>Client 03</mark> rejected batch 14 again.”</span></p>
+          </div>
+          <ul class="sq blk">
+            <li>The same stand-in everywhere: Person 07 stays Person 07.</li>
+            <li>Signatures, file names and metadata are checked too.</li>
+            <li>People review the result. You approve a sample.</li>
+          </ul>
+          <p class="quote small">Removing names is one step, not a guarantee. That is why scope and exclusions are written into the contract.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Control: what is the risk? -->
+    <section class="sec" id="control" aria-labelledby="control-title">
+      <div class="sec-head">
+        <span class="num">04 / Control</span>
+        <h2 id="control-title">You decide what goes in, and when.</h2>
+      </div>
+      <div class="split">
+        <figure class="diag">
+          <div class="diag-box"><canvas data-diagram="scope" width="96" height="49" role="img" aria-label="Animation: a pointer ticks drawings, reports, code and tickets in, while HR, payroll, health and passwords are greyed out and struck through."></canvas></div>
+          <figcaption>You tick what goes in. HR, payroll, health and passwords stay out.</figcaption>
+        </figure>
+        <div class="split-body">
+          <dl class="kv">
+            <div><dt>Licence</dt><dd>Non-exclusive. Training and testing models, nothing more.</dd></div>
+            <div><dt>Ownership</dt><dd>Stays with you. Keep using the files, or license them again.</dd></div>
+            <div><dt>Scope</dt><dd>Chosen by you, written into the contract.</dd></div>
+            <div><dt>Walking away</dt><dd>Any time before signing, owing nothing.</dd></div>
+          </dl>
+          <div class="blk">
+            <h3 class="mini">Typical exclusions</h3>
+            <ul class="chips">
+              <li>HR and payroll</li>
+              <li>Health records</li>
+              <li>Passwords and credentials</li>
+              <li>Payment details</li>
+              <li>Privileged legal material</li>
+              <li>Anything a client contract forbids</li>
+            </ul>
+          </div>
+          <div class="blk">
+            <table class="tbl risk">
+              <caption>What you risk, and what limits it</caption>
+              <tbody>
+                <tr><th scope="row">Being recognised</th><td>Stand-ins, a sample you approve, a clause against re-identification</td></tr>
+                <tr><th scope="row">A client's confidentiality</th><td>What a client contract forbids stays out</td></tr>
+                <tr><th scope="row">Wasted time</th><td>No data and no cost before signing. Stop when you like.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 Value: what is it worth? -->
+    <section class="sec" id="value" aria-labelledby="value-title">
+      <div class="sec-head">
+        <span class="num">05 / Value</span>
+        <h2 id="value-title">What it could be worth</h2>
+      </div>
+      <div class="range">
+        <span class="label">Publicly listed licence ranges, not a quote</span>
+        <span class="figure">$50,000 to $1&nbsp;million</span>
+        <p>Around that, depending on volume and years covered. Some archives will not fit at all.</p>
+      </div>
+      <div class="split">
+        <figure class="diag">
+          <div class="diag-box"><canvas data-diagram="value" width="96" height="52" role="img" aria-label="Animation: stacks of files grow taller as the years covered go from 2 to 30. An illustration, not a price scale."></canvas></div>
+          <figcaption>More years, more files, more value. An illustration, not a price scale.</figcaption>
+        </figure>
+        <div class="split-body">
+          <dl class="kv">
+            <div><dt>Volume</dt><dd>Files, projects, records</dd></div>
+            <div><dt>Years</dt><dd>A long history beats a snapshot</dd></div>
+            <div><dt>Rarity</dt><dd>Niche trades, specialist processes</dd></div>
+            <div><dt>Format</dt><dd>Versions and comments, not only final copies</dd></div>
+          </dl>
+          <dl class="kv blk">
+            <div><dt>Price</dt><dd>Agreed with the buyer, in the licence.</dd></div>
+            <div><dt>Our fee to you</dt><dd><b>None.</b></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 About -->
+    <section class="sec" id="about" aria-labelledby="about-title">
+      <div class="sec-head">
+        <span class="num">06 / About</span>
+        <h2 id="about-title">Training Data Scout</h2>
+        <p class="intro">An independent broker. We find companies whose archives match what AI-data programmes are licensing, and make the introduction.</p>
+      </div>
+      <div class="duo wide">
+        <div>
+          <h3>We do</h3>
+          <ul class="sq">
+            <li>Explain the market plainly</li>
+            <li>Help you describe the scope</li>
+            <li>Introduce you, if you agree</li>
+          </ul>
+        </div>
+        <div>
+          <h3>We don't</h3>
+          <ul class="sq">
+            <li>Buy data</li>
+            <li>Take, copy or host your files</li>
+            <li>Speak for any AI company</li>
+            <li>Give legal advice</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 FAQ -->
+    <section class="sec" id="faq" aria-labelledby="faq-title">
+      <div class="sec-head">
+        <span class="num">07 / Questions</span>
+        <h2 id="faq-title">Questions directors ask</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Are we allowed to license our own archive?</summary>
+          <div class="ans"><p>Usually, for work you produced yourselves. Client work may be restricted by contract; that part stays out. Your lawyer can review the licence before you sign.</p></div>
+        </details>
+        <details>
+          <summary>Who sees the raw data?</summary>
+          <div class="ans"><p>Not us: we never take or host files. Only the programme's team that prepares the data, under the signed licence and within your scope.</p></div>
+        </details>
+        <details>
+          <summary>Can a buyer identify us?</summary>
+          <div class="ans"><p>Names are replaced, hidden identifiers are checked and you approve a sample. It is not a guarantee, so you can ask for a clause forbidding re-identification.</p></div>
+        </details>
+        <details>
+          <summary>What about our clients' confidentiality?</summary>
+          <div class="ans"><p>Client names are replaced. Anything a client contract forbids stays out, and you can exclude a client's projects entirely.</p></div>
+        </details>
+        <details>
+          <summary>Do we have to share everything?</summary>
+          <div class="ans"><p>No. One project archive or one drawing register can be enough.</p></div>
+        </details>
+        <details>
+          <summary>How much is it worth?</summary>
+          <div class="ans"><p>Publicly listed ranges run from around $50,000 to $1 million, depending on volume and years covered. That is the market, not a quote.</p></div>
+        </details>
+        <details>
+          <summary>How long does it take?</summary>
+          <div class="ans"><p>Usually weeks. Most of the work is on the programme's side; yours is the scope and the sample.</p></div>
+        </details>
+        <details>
+          <summary>What does it cost us?</summary>
+          <div class="ans"><p>Nothing. We don't charge the company.</p></div>
+        </details>
+        <details>
+          <summary>What if the company is closed?</summary>
+          <div class="ans"><p>The archive can still count. Whoever holds the rights decides: former directors, a liquidator or a new owner.</p></div>
+        </details>
+        <details>
+          <summary>Why did you contact us?</summary>
+          <div class="ans"><p>Public information suggested your kind of work matches what programmes ask for. Reply "no" to any of our emails and we won't write again. See our <a href="privacy.html">privacy notice</a>.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="contact" aria-labelledby="cta-title">
+      <h2 id="cta-title">Curious what your archive is worth?</h2>
+      <p>A few lines on the company and what it kept. No data needed.</p>
+      <div class="actions">
+        <a class="btn on-ink" href="mailto:contact@trainingdatascout.com?subject=Our%20archive">Email us</a>
+      </div>
+      <p class="addr"><a href="mailto:contact@trainingdatascout.com">contact@trainingdatascout.com</a></p>
     </section>
   </main>
 
   <footer class="foot">
-    <span translate="no">&copy; 2026 Training Data Scout</span>  </footer>
+    <div class="foot-grid">
+      <div>
+        <a class="wordmark" href="index.html" translate="no">Training Data Scout<span class="block" aria-hidden="true"></span></a>
+        <p>Independent broker. We introduce companies to AI-data programmes that license work archives. We are not an AI company and we don't buy data.</p>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:contact@trainingdatascout.com">contact@trainingdatascout.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>On this page</h2>
+        <ul>
+          <li><a href="#data">Your archive</a></li>
+          <li><a href="#process">How it works</a></li>
+          <li><a href="#anonymisation">Anonymisation</a></li>
+          <li><a href="#value">Value</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="privacy.html">Privacy notice</a></li>
+          <li><a href="legal.html">Legal notice</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span translate="no">&copy; 2026 Training Data Scout</span>
+      <span>No cookies, no tracking on this site.</span>
+    </div>
+  </footer>
 </div>
 
 <script src="dither.js"></script>
 <script src="picto.js"></script>
+<script src="diagrams.js"></script>
+<script src="menu.js"></script>
 </body>
 </html>

@@ -4,10 +4,9 @@
 // outlined by one cell and filled with an ordered (Bayer) halftone stipple.
 // company: archive boxes on shelves that erode into rising grain and re-form.
 // expert:  head-and-shoulders, stippled, with a slowly drifting threshold.
+// Exposes its helpers as window.TDSPixel for diagrams.js.
 // Optional ?t=SECONDS (or window.__pictoTime) freezes time on one static frame.
 (function () {
-  var nodes = document.querySelectorAll("canvas.picto");
-  if (!nodes.length || !nodes[0].getContext) return;
   var CELL = 2.5, CELL_SMALL = 2, FPS = 13, LOOP = 9, SEED = 0x2b91c7;
   var INK = 0xff121110; // #101112, little-endian ABGR
 
@@ -90,6 +89,13 @@
     }
     return 0;
   }
+
+  // Shared with diagrams.js (same grain, same stipple, same archive boxes).
+  window.TDSPixel = { hash: hash, smooth: smooth, clamp: clamp, vnoise: vnoise, fbm: fbm,
+    bayer: bayer, companyDensity: companyDensity, LASTSHELF: LASTSHELF, INK: INK };
+
+  var nodes = document.querySelectorAll("canvas.picto");
+  if (!nodes.length || !nodes[0].getContext) return;
 
   function build(st, cols) {
     var n = cols * cols, i, x, y, co = st.kind === "company";
