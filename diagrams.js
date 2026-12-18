@@ -285,8 +285,7 @@
       m.fill(69, 18, 3, 2); m.fill(73, 19, 4, 1);
       // tracks
       [[18, 23], [37, 51], [62, 67], [79, 83]].forEach(function (s) { for (var k = s[0]; k < s[1]; k++) if (!(k & 1)) m.set(k, 16); });
-      // step numbers
-      m.text("1", 10, 28); m.text("2", 29, 28); m.text("3", 55, 28); m.text("4", 72, 28); m.text("5", 89, 28);
+      // (no step numbers: the page now lists 7 steps, the drawing shows the path of the data)
       this.base = m;
       // 5 the model: nodes and links, lit one layer after another
       var cols = [[84, [9, 14, 19]], [89, [11, 17]], [93, [14]]], nodes = [], links = new Mask(W, H);
